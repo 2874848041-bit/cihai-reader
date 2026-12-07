@@ -71,10 +71,10 @@ body[data-icon="solid"] .tabs button.on .ico{background:var(--brand);color:var(-
 .ibtn.plain{background:transparent;border-color:transparent}
 .ibtn .ico{width:18px;height:18px}
 .btn .ico{width:18px;height:18px}
-.overlay{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
-.overlay .top{padding:12px 14px;display:flex;align-items:center;gap:10px}
+.overlay{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.overlay .top{padding:12px 14px;display:flex;align-items:center;gap:10px;flex:none}
 .overlay .top .x{width:34px;height:34px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:18px;line-height:1}
-.overlay .body{flex:1;overflow:auto;padding:0 14px 24px;max-width:560px;width:100%;margin:0 auto}
+.overlay .body{flex:1;min-height:0;overflow:auto;padding:0 14px calc(24px + env(safe-area-inset-bottom,0px));max-width:560px;width:100%;margin:0 auto}
 .word{font-size:34px;font-weight:600;letter-spacing:.5px;text-align:center;margin:6px 0 2px;word-break:break-all}
 .ph{text-align:center;color:var(--sub);font-size:16px;margin-bottom:10px}
 .tr{text-align:center;font-size:16px;margin-bottom:12px}
