@@ -1,0 +1,1 @@
+window.__CH&&window.__CH("study_scarlet",1,{"t": "CHAPTER VII. THE CONCLUSION.", "paras": ["A STUDY IN SCARLET. PART I.", "(Being a reprint from the Reminiscences of JOHN H. WATSON, M.D., Late of the Army Medical Department.)"], "zh": ["血字的研究　第一部", "（摘自前陆军军医署约翰·华生医生的回忆录。）"]});

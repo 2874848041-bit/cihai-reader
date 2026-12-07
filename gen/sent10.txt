@@ -1,0 +1,250 @@
+chemist|The chemist tested the water sample.|化学家检测了水样。
+per|These apples cost five yuan per kilo.|这些苹果每公斤五元。
+clumsy|He is clumsy with his hands.|他手很笨。
+alphabet|He learned the alphabet at five.|他五岁学会了字母表。
+handwriting|Her handwriting is easy to read.|她的字迹很好认。
+hatch|The eggs hatched after three weeks.|蛋三周后孵出来了。
+infer|What can we infer from these facts?|从这些事实我们能推断出什么？
+evidence|There is no evidence against him.|没有对他不利的证据。
+sole|He put a new sole on the shoe.|他给鞋换了个新底。
+rack|He put his coat on the rack.|他把外套挂在衣架上。
+germ|Germs can spread through the air.|细菌会通过空气传播。
+secondary|This is a secondary problem.|这是次要问题。
+daring|It was a daring plan.|这是个大胆的计划。
+multiple|There are multiple reasons for it.|这有多种原因。
+lace|He tied his shoe laces.|他系好鞋带。
+needless|Needless to say, he was late.|不用说，他迟到了。
+pluralism|The society values pluralism.|这个社会重视多元性。
+orbit|The satellite is in orbit.|卫星在轨道上运行。
+pan|She fried the eggs in a pan.|她用平底锅煎蛋。
+racially|The two groups are racially different.|两个群体在种族上不同。
+breadth|The breadth of the room is five meters.|房间宽五米。
+dread|He felt dread before the exam.|考试前他很畏惧。
+parallel|The two roads are parallel.|两条路是平行的。
+lad|He is a young lad of sixteen.|他是个十六岁的小伙子。
+conspicuous|There was a conspicuous sign at the gate.|门口有个醒目的牌子。
+flavour|This ice cream has a strong flavour.|这个冰淇淋味道很浓。
+radius|The circle has a radius of two meters.|这个圆半径两米。
+broom|He swept the floor with a broom.|他用扫帚扫地。
+grab|He grabbed the bag and ran.|他抢过包就跑了。
+misconception|It is a common misconception.|这是个常见的误解。
+rearrange|They rearranged the desks in the room.|他们重新摆了房间的桌子。
+hasten|The rain hastened their return.|雨促使他们提前返回。
+prolong|They prolonged the meeting by an hour.|他们把会议延长了一小时。
+digest|It takes time to digest this information.|消化这些信息需要时间。
+hesitant|He was hesitant about the price.|他对价格犹豫不决。
+curve|The road has a sharp curve.|这条路有个急弯。
+attentive|The students were attentive in class.|学生上课很专心。
+donkey|The donkey carried the bags up the hill.|驴把袋子驮上山。
+rebel|The people rebelled against the king.|人民反抗国王。
+audio|The course includes audio materials.|这门课有音频材料。
+biotechnology|She works in biotechnology.|她从事生物技术工作。
+throughout|It rained throughout the night.|整夜都在下雨。
+outdoors|The children played outdoors all day.|孩子们整天在户外玩。
+compress|He compressed the file before sending.|发送前他压缩了文件。
+sulfur|Sulfur is found near volcanoes.|硫在火山附近可以找到。
+sulphur|The factory uses sulphur in production.|工厂在生产中使用硫。
+inference|His inference was wrong.|他的推断是错的。
+persuasion|It took a lot of persuasion to change his mind.|说服他改变主意费了很大劲。
+spill|He spilled the milk on the table.|他把牛奶洒在桌上。
+promotional|They sent a promotional letter.|他们寄了一封促销信。
+misguided|His attempt was misguided.|他的尝试是错误的。
+clash|The two groups clashed in the street.|两群人在街上发生冲突。
+plentiful|Fruit is plentiful in summer.|夏天水果丰富。
+amplify|The speaker amplifies his voice.|扬声器放大他的声音。
+acquaint|He acquainted me with the rules.|他让我了解了规则。
+statistic|The statistic shows a clear trend.|这个统计数字显示出明显趋势。
+inefficient|The old system is inefficient.|旧系统效率低。
+thermometer|The thermometer shows thirty degrees.|温度计显示三十度。
+convert|They converted the barn into a house.|他们把谷仓改成了房子。
+vibrate|The phone vibrated in his pocket.|手机在他口袋里振动。
+conflict|His duty conflicted with his interest.|他的责任与利益冲突。
+amuse|The joke amused everyone.|这个笑话逗乐了大家。
+underline|He underlined the key words.|他划出了关键词。
+motion|The train was still in motion.|火车还在运行中。
+resume|They resumed the meeting after lunch.|午饭后他们继续开会。
+grieve|His death grieved the whole family.|他的去世让全家人悲痛。
+cast|He cast a stone into the river.|他往河里扔了块石头。
+voltage|The voltage here is two hundred twenty.|这里的电压是二百二十伏。
+heading|The heading is at the top of the page.|标题在页面上方。
+publicize|They publicized the event on TV.|他们在电视上宣传了这次活动。
+burden|His family is a heavy burden.|他的家庭是沉重的负担。
+merit|The plan has both merits and faults.|这个计划有优点也有缺点。
+pessimistic|He is pessimistic about the result.|他对结果很悲观。
+affirmation|She gave an affirmation of the plan.|她对计划表示肯定。
+exterior|The exterior of the house is white.|房子外部是白色的。
+harness|They harnessed the river to make power.|他们利用河流发电。
+troublesome|The problem is very troublesome.|这个问题很麻烦。
+gloomy|The weather is gloomy today.|今天天气阴沉。
+typewriter|She wrote the letter on a typewriter.|她用打字机写了信。
+annoy|The noise annoyed the neighbors.|噪音惹恼了邻居。
+scare|The dog scared the child.|狗吓到了孩子。
+melon|We shared a sweet melon.|我们分吃了一个甜瓜。
+shade|They sat in the shade of a tree.|他们坐在树荫下。
+temper|He lost his temper and shouted.|他发脾气大喊。
+charm|The old town has great charm.|这座老城很有魅力。
+anyhow|Anyhow, we finished the work.|不管怎样，我们完成了工作。
+downward|The path goes downward.|小路向下延伸。
+stale|The bread has gone stale.|面包不新鲜了。
+remedy|There is no simple remedy for this.|这没有简单的补救办法。
+lame|His horse is lame and cannot run.|他的马瘸了，跑不了。
+alert|He alerted the police at once.|他立刻报了警。
+faulty|The machine has a faulty part.|机器有个零件有毛病。
+continual|There were continual interruptions.|不断有人打断。
+bubble|Soap bubbles floated in the air.|肥皂泡在空中飘。
+weed|We pulled the weeds from the garden.|我们把花园里的杂草拔了。
+hospitalize|He was hospitalized for a week.|他住院了一周。
+poisonous|This mushroom is poisonous.|这种蘑菇有毒。
+steady|He has a steady job.|他有份稳定的工作。
+coupon|She used a coupon to pay less.|她用优惠券省了钱。
+gasp|He gasped for air after running.|跑完后他大口喘气。
+profile|She drew his profile on the paper.|她在纸上画了他的侧影。
+metric|The country uses the metric system.|这个国家使用公制。
+crown|The king wore a gold crown.|国王戴着金冠。
+upright|He stood upright against the wall.|他笔直地靠墙站着。
+spur|His words were a spur to action.|他的话促使大家行动。
+brittle|The glass is old and brittle.|玻璃又旧又脆。
+scold|She scolded him for being late.|她责备他迟到。
+tone|His tone of voice was angry.|他的语气很生气。
+installment|He paid for the car in installments.|他分期付款买了车。
+subtract|Subtract five from ten and you get five.|十减五得五。
+nourish|Good food nourishes the body.|好食物滋养身体。
+upbringing|His upbringing was strict.|他家教很严。
+manufacture|The factory manufactures shoes.|这家工厂生产鞋。
+unbearable|The pain was unbearable.|疼痛难以忍受。
+poll|The poll shows most people agree.|民意调查显示多数人同意。
+hostess|The hostess greeted us at the door.|女主人在门口迎接我们。
+bath|He took a hot bath after work.|下班后他洗了个热水澡。
+adjective|In this sentence the word is an adjective.|这个词在句中是形容词。
+unintended|The result was unintended.|这个结果出乎意料。
+ally|They allied with the other country.|他们与另一个国家结盟。
+disguise|He disguised his voice on the phone.|他在电话里伪装了声音。
+trim|He keeps his hair trim.|他把头发保持整齐。
+brandy|He drank a glass of brandy.|他喝了一杯白兰地。
+bare|He walked on the bare floor.|他走在光地板上。
+cycle|The cycle of the seasons repeats.|四季循环往复。
+internship|She did an internship at a bank.|她在银行实习。
+discipline|The school has strict discipline.|学校纪律严格。
+roast|She roasted the meat in the oven.|她在烤箱里烤肉。
+swell|The river swelled after the rain.|雨后河水上涨。
+bloody|It was bloody cold outside.|外面冷得要命。
+proportional|The pay is proportional to the work.|报酬与工作量成比例。
+preserve|We must preserve old buildings.|我们必须保护古建筑。
+tedious|The work is long and tedious.|这工作又长又单调。
+collective|They made a collective decision.|他们做了集体决定。
+parade|They watched the parade from the street.|他们在街上看游行。
+insecure|He feels insecure about his job.|他对工作感到不安。
+surplus|The country has a grain surplus.|这个国家粮食有余。
+downsize|The company downsized last year.|公司去年裁员了。
+heap|There is a heap of clothes on the bed.|床上有一堆衣服。
+following|He left the following morning.|他第二天早上离开了。
+preferable|A small car is preferable for the city.|在城里小车更合适。
+flourish|The plants flourish in the sun.|植物在阳光下茂盛生长。
+brake|He hit the brake and stopped.|他踩刹车停了下来。
+patch|He put a patch on his jeans.|他在牛仔裤上打了个补丁。
+slap|He slapped the table angrily.|他生气地拍桌子。
+frown|She frowned at the bad news.|她对坏消息皱起眉头。
+squeeze|He squeezed the orange for juice.|他挤橙子榨汁。
+bundle|He carried a bundle of newspapers.|他抱着一捆报纸。
+overstate|He overstated the danger.|他夸大了危险。
+whichever|Whichever you choose is fine.|你选哪个都行。
+herd|A herd of cattle crossed the road.|一群牛穿过马路。
+gray|The sky was gray all day.|天空整天都是灰的。
+plunge|He plunged into the cold water.|他跳进冷水里。
+worthy|He is worthy of the prize.|他配得上这个奖。
+victimize|The policy victimized small farmers.|这项政策让小农户受害。
+humid|The air is very humid here.|这里空气很潮湿。
+fundamental|Trust is fundamental to friendship.|信任是友谊的基础。
+dialect|They speak a local dialect.|他们说当地方言。
+kettle|She put the kettle on for tea.|她烧水泡茶。
+saucer|He put the cup on the saucer.|他把杯子放在茶托上。
+adoptive|His adoptive parents loved him.|他的养父母很爱他。
+nest|The bird built a nest in the tree.|鸟在树上筑了巢。
+clothe|The charity clothed the poor children.|慈善机构给贫困儿童提供衣物。
+moderate|He takes moderate exercise every day.|他每天做适量运动。
+routine|Getting up early is part of his routine.|早起是他日常的一部分。
+exceedingly|She was exceedingly happy.|她非常开心。
+learned|He is a learned professor.|他是位博学的教授。
+mate|He went to the pub with his mates.|他和伙伴去了酒吧。
+crop|The main crop here is rice.|这里的主要作物是水稻。
+hire|They hired a new teacher.|他们聘了一位新老师。
+backward|He took a step backward.|他向后退了一步。
+faint|There was a faint light in the room.|房间里有一丝微光。
+mute|He stayed mute during the meeting.|会上他一直沉默。
+dampen|The news dampened our spirits.|这消息让我们情绪低落。
+rouse|The noise roused him from sleep.|噪音把他吵醒了。
+angle|The two lines meet at an angle.|两条线以一个角度相交。
+drip|The tap is dripping.|水龙头在滴水。
+marginalize|The policy marginalized small shops.|政策把小店边缘化了。
+disable|The injury disabled him for life.|伤病使他终身残疾。
+reference|He used the book as a reference.|他把这本书当参考。
+frequent|Storms are frequent in summer.|夏天常有暴风雨。
+intimate|They are intimate friends.|他们是亲密朋友。
+steep|The price is too steep for me.|这个价格对我来说太高。
+scrape|He scraped the paint off the door.|他刮掉了门上的漆。
+shortcut|There is no shortcut to success.|成功没有捷径。
+captive|The captives were set free.|俘虏被释放了。
+wax|She put wax on the floor.|她给地板打蜡。
+sympathize|I sympathize with your problem.|我同情你的处境。
+overhead|The plane flew overhead.|飞机从头顶飞过。
+submerge|The village was submerged by the flood.|村庄被洪水淹没。
+cop|A cop stood at the corner.|一名警察站在街角。
+arabian|The Arabian Peninsula is very dry.|阿拉伯半岛非常干燥。
+lag|His work lagged behind the others.|他的工作落后于别人。
+homogeneous|The students are a homogeneous group.|学生是同质的群体。
+blossom|The trees are in blossom.|树开花了。
+bogus|He paid with a bogus note.|他用假钞付款。
+dock|The ship is at the dock.|船停在船坞。
+cashier|Pay the cashier at the door.|在门口向出纳付款。
+economical|She is economical with money.|她花钱很节约。
+farther|He ran farther than I did.|他跑得比我远。
+further|We need to discuss it further.|我们需要进一步讨论。
+esteem|His work earned him high esteem.|他的工作为他赢得很高声望。
+vice|Gambling is a vice.|赌博是恶习。
+ax|He cut the tree with an ax.|他用斧子砍树。
+adversity|He stayed strong in adversity.|他在逆境中保持坚强。
+grace|She dances with great grace.|她舞姿优美。
+button|He lost a button from his coat.|他外套掉了一颗扣子。
+stable|The price has been stable this year.|今年价格稳定。
+complement|The two subjects complement each other.|两门课互相补充。
+loop|He made a loop in the rope.|他在绳子上打了个圈。
+insert|Insert the card into the machine.|把卡插入机器。
+consent|Her parents consented to the trip.|她父母同意了这次旅行。
+arithmetic|Children learn arithmetic first.|孩子先学算术。
+offensive|His joke was offensive.|他的玩笑很无礼。
+phase|The project is in its first phase.|项目处于第一阶段。
+measurable|There was a measurable improvement.|有了可测量的改善。
+liter|A liter of water weighs one kilo.|一升水重一公斤。
+depress|The bad news depressed him.|坏消息让他沮丧。
+pointless|The argument was pointless.|这场争论毫无意义。
+joyful|The family had a joyful evening.|全家度过了一个快乐的晚上。
+spit|He spat on the ground.|他往地上吐了口唾沫。
+logically|He explained the problem logically.|他有条理地解释了问题。
+coward|Only a coward would run away.|只有懦夫才会逃跑。
+cooperative|The workers were very cooperative.|工人们很配合。
+triumph|The team returned in triumph.|球队凯旋。
+damn|Damn, I forgot my keys.|该死，我忘了钥匙。
+relativity|Einstein's theory of relativity is famous.|爱因斯坦的相对论很有名。
+fancy|She wore a fancy dress.|她穿了一件华丽的裙子。
+constant|He is under constant pressure.|他一直处于压力之下。
+exploit|They exploit the coal mine here.|他们在这里开采煤矿。
+pat|He gave the dog a gentle pat.|他轻轻拍了拍狗。
+budget|We must keep within the budget.|我们必须控制在预算内。
+marine|Marine life is rich here.|这里的海洋生物很丰富。
+claw|The cat scratched him with its claw.|猫用爪子抓了他。
+foreseeable|There will be no change in the foreseeable future.|可预见的未来不会有变化。
+bounce|The ball bounced off the wall.|球从墙上弹回来。
+groan|He groaned when he lifted the box.|他搬箱子时呻吟了一声。
+outward|The outward sign of the disease is a rash.|这种病的外在表现是皮疹。
+outwards|The door opens outwards.|门向外开。
+sway|His words swayed the whole class.|他的话影响了全班。
+beggar|The beggar sat by the road.|乞丐坐在路边。
+branch|A bird sat on the branch.|一只鸟站在树枝上。
+inadequacy|He felt a sense of inadequacy.|他感到自己不足。
+durability|We tested the durability of the shoes.|我们测试了鞋的耐用性。
+englishman|He is an Englishman living in China.|他是住在中国的英国人。
+fruitful|Their discussion was fruitful.|他们的讨论很有成果。
+image|The company has a good image.|公司形象良好。
+dishwasher|He put the plates in the dishwasher.|他把盘子放进洗碗机。
+shrink|The sweater shrank in the wash.|毛衣洗后缩水了。
+interracial|The city has many interracial families.|这座城市有许多跨种族家庭。

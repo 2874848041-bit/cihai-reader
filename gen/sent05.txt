@@ -1,0 +1,500 @@
+relieve|The medicine relieved his pain.|药物缓解了他的疼痛。
+relieve|She felt relieved after the exam.|考完试她松了口气。
+suspicion|His behavior raised suspicion.|他的行为引起了怀疑。
+suspicion|She looked at him with suspicion.|她怀疑地看着他。
+residence|His residence is near the school.|他的住处离学校很近。
+residence|They took up residence in the city.|他们在这个城市定居。
+signature|Put your signature at the bottom.|在底部签上你的名字。
+signature|He collected the manager's signature.|他拿到了经理的签名。
+suspend|The lamp was suspended from the ceiling.|灯悬挂在天花板上。
+suspend|The league suspended him for two games.|联赛让他停赛两场。
+desire|He has a strong desire to learn.|他有强烈的学习欲望。
+desire|She expressed a desire to travel.|她表达了旅行的愿望。
+pension|He lives on a small pension.|他靠微薄的养老金生活。
+pension|She will get a pension at sixty.|她六十岁可以领养老金。
+theoretical|The idea is only theoretical.|这个想法只是理论上的。
+theoretical|He explained the theoretical basis.|他解释了理论基础。
+delicate|The glass is very delicate.|这个玻璃杯很易碎。
+delicate|She has a delicate voice.|她的声音很轻柔。
+forehead|He touched his forehead to check the fever.|他摸了摸额头看是否发烧。
+forehead|She has a small scar on her forehead.|她额头上有个小疤。
+rebuild|They rebuilt the bridge after the flood.|洪水后他们重建了桥。
+rebuild|It took two years to rebuild the town.|重建这座城镇花了两年。
+electrical|There is an electrical problem in the house.|房子里有电路问题。
+electrical|He bought some electrical tools.|他买了一些电工工具。
+detective|The detective solved the case in a week.|侦探一周就破了案。
+detective|She reads detective stories.|她读侦探小说。
+compensation|He received compensation for the loss.|他得到了损失赔偿。
+compensation|The money was compensation for his work.|这笔钱是对他工作的补偿。
+signal|The signal is very weak here.|这里信号很弱。
+signal|He signaled to us to stop.|他示意我们停下。
+attraction|The lake is a big tourist attraction.|这个湖是重要的旅游景点。
+attraction|She felt a strong attraction to him.|她对他有强烈的吸引力。
+altogether|He has stopped smoking altogether.|他完全戒烟了。
+altogether|Altogether, there were ten people.|总共有十个人。
+carve|He carved his name on the tree.|他把名字刻在树上。
+carve|She carved a wooden bird.|她雕了一只木鸟。
+needle|She put the thread through the needle.|她把线穿过针。
+needle|The nurse used a new needle.|护士用了新针头。
+invisible|The germs are invisible to the eye.|细菌肉眼看不见。
+invisible|There is an invisible wall between them.|他们之间有一道无形的墙。
+engagement|They announced their engagement.|他们宣布了订婚。
+engagement|He has a speaking engagement tonight.|他今晚有一场演讲。
+ankle|He twisted his ankle playing football.|他踢球时扭伤了脚踝。
+ankle|The water reached her ankles.|水没到了她的脚踝。
+transaction|Every transaction is recorded.|每笔交易都有记录。
+transaction|The bank charges a fee for the transaction.|银行对这笔交易收费。
+mild|The winter here is mild.|这里的冬天很温和。
+mild|He had a mild cold last week.|他上周得了轻度感冒。
+exhibit|The museum will exhibit old photos.|博物馆将展出老照片。
+exhibit|The child exhibited great curiosity.|这个孩子表现出极大的好奇心。
+amid|He stood amid the crowd.|他站在人群中。
+amid|The village lies amid green hills.|村庄坐落在青山之中。
+identical|The two shirts are identical.|这两件衬衫一模一样。
+identical|Their answers were almost identical.|他们的答案几乎相同。
+precise|He gave a precise answer.|他给出了精确的回答。
+precise|Please tell me the precise time.|请告诉我准确的时间。
+structural|There is a structural problem in the bridge.|桥有结构问题。
+structural|They made structural changes to the plan.|他们对计划做了结构调整。
+diagnose|The doctor diagnosed the disease early.|医生早期就诊断出了这种病。
+diagnose|It is hard to diagnose the problem.|这个问题很难诊断。
+liberty|They fought for liberty.|他们为自由而战。
+liberty|The bird was given its liberty.|这只鸟获得了自由。
+oxygen|Plants give off oxygen.|植物释放氧气。
+oxygen|We need oxygen to breathe.|我们需要氧气来呼吸。
+provided|You can go, provided you finish the work.|只要完成工作你就可以去。
+provided|We will help, provided you ask us.|只要你开口，我们就会帮忙。
+promising|He is a promising young player.|他是个有前途的年轻选手。
+promising|The results look promising.|结果看起来很有希望。
+conscious|She was conscious of being watched.|她意识到有人在看她。
+conscious|He was not conscious when we arrived.|我们到的时候他没有意识。
+determination|His determination carried him through.|他的意志让他坚持了下来。
+determination|She showed great determination to finish.|她表现出完成任务的坚定决心。
+bite|The dog bit his leg.|狗咬了他的腿。
+bite|He took a big bite of the apple.|他咬了一大口苹果。
+frame|The picture has a wooden frame.|这幅画有木框。
+frame|He built a frame for the tent.|他为帐篷搭了架子。
+evil|They fought against evil.|他们与邪恶作斗争。
+evil|The story is about good and evil.|这个故事讲的是善与恶。
+acquisition|The acquisition of knowledge takes time.|获取知识需要时间。
+acquisition|The company made a new acquisition.|公司完成了一笔新收购。
+giant|He is a giant of the industry.|他是这个行业的巨擘。
+giant|The giant tree is three hundred years old.|这棵巨树有三百年了。
+departure|The departure of the train is at six.|火车六点发车。
+departure|We arrived before his departure.|我们在他出发前到了。
+guidance|He did the work under her guidance.|他在她的指导下完成了工作。
+guidance|Good guidance helps children grow.|好的引导帮助孩子成长。
+happiness|Everyone wants happiness.|每个人都想要幸福。
+happiness|The child brought happiness to the family.|这个孩子给家庭带来快乐。
+statue|There is a statue in the square.|广场上有一座雕像。
+statue|The statue is made of stone.|这座雕像是石头做的。
+decent|He is a decent man.|他是个正派人。
+decent|She earns a decent living.|她过着体面的生活。
+destination|We reached our destination at night.|我们夜里到达了目的地。
+destination|The island is a popular destination.|这个岛是热门目的地。
+fist|He hit the table with his fist.|他用拳头砸桌子。
+fist|She held the money in her fist.|她把钱攥在拳头里。
+generous|He is generous to his friends.|他对朋友很慷慨。
+generous|It was generous of you to help.|你能帮忙真是慷慨。
+rescue|They rescued the boy from the river.|他们从河里救起了男孩。
+rescue|The rescue team arrived within an hour.|救援队一小时内就到了。
+thereby|He worked hard, thereby improving his skills.|他努力工作，从而提高了技能。
+thereby|They saved money, thereby finishing early.|他们省了钱，因此提前完成。
+sunlight|The room is full of sunlight.|房间充满阳光。
+sunlight|Plants need sunlight to grow.|植物生长需要阳光。
+feedback|The teacher gave us useful feedback.|老师给了我们有用的反馈。
+feedback|We need your feedback on the plan.|我们需要你对计划的反馈。
+laser|The doctor used a laser in the operation.|医生在手术中用了激光。
+laser|The laser can cut metal.|激光能切割金属。
+bold|He made a bold decision.|他做了一个大胆的决定。
+bold|The design uses bold colors.|这个设计用了醒目的颜色。
+reluctant|He was reluctant to leave.|他不愿离开。
+reluctant|She gave a reluctant agreement.|她勉强同意了。
+practically|The work is practically finished.|这项工作实际上完成了。
+practically|He knows practically nothing about it.|他对此几乎一无所知。
+tune|He hummed a tune while working.|他边工作边哼曲子。
+tune|The piano is out of tune.|钢琴走音了。
+advocate|She is an advocate of free education.|她倡导免费教育。
+advocate|Many people advocate a shorter week.|许多人主张缩短工时。
+realm|The king ruled a large realm.|国王统治着一个大王国。
+realm|He is famous in the realm of science.|他在科学界很有名。
+ban|The school banned phones in class.|学校禁止在课堂上用手机。
+ban|The city put a ban on smoking.|城市禁止吸烟。
+strip|He stripped the old paint from the door.|他把门上的旧漆刮掉。
+strip|The wind stripped the trees of leaves.|风把树叶吹光了。
+hesitate|Do not hesitate to ask for help.|需要帮助尽管说。
+hesitate|He hesitated before answering.|他回答前犹豫了一下。
+debate|They had a debate about the plan.|他们就这个计划辩论了一场。
+debate|The issue is still under debate.|这个问题仍在讨论中。
+handle|She handled the problem very well.|她把问题处理得很好。
+handle|He can handle the heavy bag alone.|他能独自搬动这个重包。
+garbage|Please take out the garbage.|请把垃圾拿出去。
+garbage|The street was full of garbage.|街上满是垃圾。
+addition|The addition of two numbers is easy.|两数相加很容易。
+addition|In addition, he speaks French.|此外他还会说法语。
+diplomatic|They signed a diplomatic agreement.|他们签署了外交协议。
+diplomatic|He took a diplomatic way to solve it.|他用外交方式解决了问题。
+elegant|She wore an elegant dress.|她穿了一件优雅的连衣裙。
+elegant|The room has elegant furniture.|房间里有雅致的家具。
+reception|The reception was held in a hotel.|招待会在酒店举行。
+reception|She works at the reception desk.|她在前台工作。
+vanish|The thief vanished into the crowd.|小偷消失在人群中。
+vanish|The pain vanished after a while.|过了一会儿疼痛消失了。
+chin|He lifted her chin gently.|他轻轻抬起她的下巴。
+chin|He has a small scar on his chin.|他下巴上有个小疤。
+trail|We followed the trail through the forest.|我们沿着小路穿过森林。
+trail|The police found a trail of footprints.|警方发现一串脚印。
+necessity|Food is a necessity.|食物是必需品。
+necessity|There is no necessity to rush.|没有必要着急。
+confess|He confessed to the crime.|他承认了罪行。
+confess|She confessed that she was afraid.|她承认自己害怕。
+interior|They painted the interior walls white.|他们把内墙刷成白色。
+interior|The interior of the house is dark.|房子内部很暗。
+casual|He wears casual clothes at home.|他在家穿便装。
+casual|It was a casual meeting.|那是一次偶然的会面。
+gravity|Gravity keeps us on the ground.|重力让我们留在地面上。
+gravity|His face showed the gravity of the matter.|他的脸色显示出事情的严重。
+enroll|She enrolled in an English course.|她报名了英语课程。
+enroll|Two hundred students enrolled this year.|今年有两百名学生注册。
+minimize|We should minimize the risk.|我们应该把风险降到最低。
+minimize|He minimized the importance of the problem.|他淡化了问题的重要性。
+isolate|The snow isolated the village.|大雪使村庄与外界隔绝。
+isolate|They isolated the sick animal.|他们把生病的动物隔离了。
+pump|The pump brings water from the well.|水泵从井里抽水。
+pump|He pumped air into the tire.|他给轮胎打气。
+productive|The meeting was very productive.|这次会议很有成效。
+productive|She had a productive morning.|她上午效率很高。
+assembly|The assembly of the machine took a day.|组装这台机器花了一天。
+assembly|There was a school assembly on Monday.|周一有全校集会。
+dynamic|The city is young and dynamic.|这座城市年轻而有活力。
+dynamic|The market is changing in a dynamic way.|市场在动态变化。
+equation|The equation has two answers.|这个方程有两个解。
+equation|He wrote the equation on the board.|他把方程写在黑板上。
+angel|She is like an angel to the children.|她对孩子们来说像天使。
+angel|The story tells of a guardian angel.|这个故事讲了一位守护天使。
+switch|He switched the light off.|他关了灯。
+switch|She switched from coffee to tea.|她从喝咖啡改成了喝茶。
+prohibit|The law prohibits smoking here.|法律禁止在这里吸烟。
+prohibit|They prohibit pets in the hall.|他们禁止带宠物进大厅。
+representative|She is the representative of the class.|她是班里的代表。
+representative|A sales representative called yesterday.|一位销售代表昨天来过电话。
+command|The officer commanded his men to stop.|军官命令部下停下。
+command|He has a good command of English.|他英语掌握得很好。
+tender|The meat is very tender.|这肉很嫩。
+tender|She has a tender heart.|她有一颗温柔的心。
+automobile|The automobile industry is important here.|汽车工业在这里很重要。
+automobile|They bought a new automobile.|他们买了一辆新车。
+artificial|Artificial light helps plants grow.|人工光帮助植物生长。
+artificial|She does not like artificial flowers.|她不喜欢假花。
+descend|The plane began to descend.|飞机开始下降。
+descend|They descended the mountain before dark.|他们天黑前下了山。
+hook|He hung his coat on the hook.|他把外套挂在挂钩上。
+hook|The fish took the hook.|鱼咬钩了。
+tide|The tide comes in and goes out.|潮水涨了又落。
+tide|The boat sailed with the tide.|船顺着潮水航行。
+readily|He readily agreed to help.|他欣然同意帮忙。
+readily|The book is readily available.|这本书很容易买到。
+cooperate|The two teams cooperated well.|两个团队合作得很好。
+cooperate|They agreed to cooperate on the project.|他们同意在项目上合作。
+hardware|The shop sells hardware and tools.|这家店卖五金和工具。
+hardware|The computer hardware needs upgrading.|电脑硬件需要升级。
+pillow|She put her head on the pillow.|她把头枕在枕头上。
+pillow|The pillow is too soft for me.|这个枕头对我来说太软。
+continent|Africa is a large continent.|非洲是一块大陆。
+continent|They crossed the continent by train.|他们乘火车横穿大陆。
+circuit|There is a problem in the circuit.|电路有问题。
+circuit|He ran three circuits of the track.|他绕跑道跑了三圈。
+shortage|There is a shortage of water here.|这里缺水。
+shortage|The shortage of workers is serious.|工人短缺很严重。
+annually|The meeting is held annually.|这个会议每年举行一次。
+annually|He earns fifty thousand yuan annually.|他年收入五万元。
+lately|Have you seen him lately?|你最近见过他吗？
+lately|Lately, he has been very busy.|最近他非常忙。
+trap|The hunter set a trap for the fox.|猎人为狐狸设了陷阱。
+trap|The question was a trap.|这个问题是个圈套。
+deadline|The deadline is Friday at five.|截止时间是周五五点。
+deadline|He missed the deadline again.|他又错过了截止日期。
+undertake|She undertook the task alone.|她独自承担了这项任务。
+undertake|They undertook to finish in a month.|他们承诺一个月完成。
+ridiculous|The idea sounds ridiculous.|这个想法听起来很荒谬。
+ridiculous|He paid a ridiculous price for it.|他为此付了荒唐的价钱。
+automatic|The door is automatic.|这扇门是自动的。
+automatic|Breathing is automatic.|呼吸是自动的。
+diamond|She wears a diamond ring.|她戴着一枚钻戒。
+diamond|Diamond is the hardest natural material.|钻石是最硬的天然物质。
+stem|The stem of the flower is broken.|花茎断了。
+stem|The problem stems from poor planning.|问题源于计划不周。
+quantity|We need a large quantity of paper.|我们需要大量纸张。
+quantity|The quantity of food was small.|食物数量很少。
+genius|He is a mathematical genius.|他是数学天才。
+genius|Her genius was clear at an early age.|她的天赋很小就显现出来。
+monument|They built a monument in the square.|他们在广场上建了纪念碑。
+monument|The old bridge is a historic monument.|这座古桥是历史遗迹。
+accuracy|The accuracy of the test is high.|测试的准确性很高。
+accuracy|He checked the accuracy of the figures.|他核对了数字的准确性。
+loyalty|His loyalty to the team is strong.|他对团队很忠诚。
+loyalty|We should reward loyalty.|我们应该奖励忠诚。
+credit|He bought the car on credit.|他用赊账方式买了车。
+credit|She deserves credit for the idea.|这个点子应该归功于她。
+gasoline|The price of gasoline has risen.|汽油价格上涨了。
+gasoline|We need to buy more gasoline.|我们需要多买些汽油。
+stiff|The bread is too stiff to eat.|面包硬得咬不动。
+stiff|He felt stiff after the long walk.|长途步行后他感到僵硬。
+output|The factory doubled its output.|工厂产量翻了一番。
+output|His output was three pages a day.|他每天写三页。
+jaw|The box hit him on the jaw.|箱子打在他下巴上。
+jaw|His jaw dropped in surprise.|他惊讶得下巴都掉了。
+grief|Her grief was hard to bear.|她的悲痛难以承受。
+grief|He spoke with deep grief.|他怀着深深的悲痛说话。
+barn|The cows sleep in the barn.|牛睡在谷仓里。
+barn|He stored the hay in the barn.|他把干草存进谷仓。
+sword|The soldier drew his sword.|士兵拔出了剑。
+sword|The sword is very old.|这把剑很古老。
+glory|The team returned in glory.|球队凯旋而归。
+glory|He won glory for his country.|他为国家赢得了荣誉。
+protective|She is very protective of her son.|她非常保护儿子。
+protective|Wear protective glasses when working.|工作时戴防护眼镜。
+dilemma|He was in a dilemma about the job.|他在工作上陷入两难。
+dilemma|We face a difficult dilemma.|我们面临艰难的选择。
+specialize|She specializes in heart surgery.|她专攻心脏外科。
+specialize|The shop specializes in old books.|这家店专营旧书。
+northeast|The wind came from the northeast.|风从东北方吹来。
+northeast|They live in the northeast of the country.|他们住在该国东北部。
+liability|The company has a big liability.|公司有巨额债务。
+liability|He is a liability to the team.|他是团队的负担。
+merchant|The merchant sold cloth and spices.|商人卖布和香料。
+merchant|He is a rich wine merchant.|他是个富有的酒商。
+stadium|The stadium can hold fifty thousand people.|体育场能容纳五万人。
+stadium|We went to the stadium for the match.|我们去体育场看比赛。
+defeat|Our team defeated theirs by two goals.|我们队以两球击败他们。
+defeat|He accepted defeat quietly.|他默默接受了失败。
+lane|We walked along a quiet lane.|我们沿着安静的小路走。
+lane|The road has four lanes.|这条路有四条车道。
+condemn|They condemned the attack.|他们谴责那次袭击。
+condemn|The court condemned him to prison.|法院判他入狱。
+optimistic|She is optimistic about the future.|她对未来很乐观。
+optimistic|We should stay optimistic.|我们应该保持乐观。
+unite|The two groups united against the plan.|两个团体联合反对这个计划。
+unite|The country was united after the war.|战争后这个国家团结起来。
+equip|They equipped the room with new computers.|他们给房间配了新电脑。
+equip|The course will equip you with skills.|这门课会给你技能。
+bless|The old man blessed the children.|老人祝福了孩子们。
+bless|She felt blessed with good health.|她觉得自己有健康的福气。
+agriculture|Agriculture is the base of the economy.|农业是经济的基础。
+agriculture|They work in agriculture.|他们从事农业。
+hostile|The crowd was hostile to the speaker.|人群对演讲者有敌意。
+hostile|The country has a hostile climate.|这个国家气候恶劣。
+instantly|He answered instantly.|他立刻回答了。
+instantly|The message arrived instantly.|消息马上就到了。
+patience|Teaching children takes patience.|教孩子需要耐心。
+patience|He lost his patience and shouted.|他失去耐心大喊起来。
+tropical|The country has a tropical climate.|这个国家是热带气候。
+tropical|Tropical fruits are cheap here.|这里热带水果便宜。
+concede|He conceded that he was wrong.|他承认自己错了。
+concede|They conceded the game in the end.|他们最终承认比赛输了。
+trace|There was no trace of the thief.|没有小偷的踪迹。
+trace|He traced the word with his finger.|他用手指描那个词。
+waggon|The farmer loaded hay onto the waggon.|农民把干草装上马车。
+waggon|They pulled the waggon by hand.|他们用手拉马车。
+wagon|The family traveled in a wagon.|这家人乘马车旅行。
+wagon|The wagon was full of goods.|车上装满了货物。
+afterward|We had dinner and afterward walked home.|我们吃了晚饭，之后走回家。
+afterward|He never spoke of it afterward.|他后来再没提过这件事。
+spectacular|The sunset was spectacular.|日落非常壮观。
+spectacular|They put on a spectacular show.|他们表演了一场精彩的演出。
+sheer|The cliff is sheer.|悬崖非常陡峭。
+sheer|It was sheer luck that he passed.|他能通过纯属运气。
+reliability|The reliability of the car is good.|这辆车可靠性不错。
+reliability|We tested the reliability of the system.|我们测试了系统的可靠性。
+secure|He secured the door before leaving.|他离开前锁好了门。
+secure|We must secure the data.|我们必须保护数据安全。
+bull|The bull ran across the field.|公牛跑过田野。
+bull|They keep ten bulls on the farm.|农场养了十头公牛。
+discourage|Do not let failure discourage you.|别让失败使你气馁。
+discourage|His parents discouraged the trip.|他父母不赞成这次旅行。
+empire|The empire lasted for three hundred years.|这个帝国持续了三百年。
+empire|He built a business empire.|他建立了一个商业帝国。
+divorce|They got a divorce last year.|他们去年离婚了。
+divorce|The divorce was hard on the children.|离婚对孩子们很痛苦。
+neutral|He stayed neutral in the argument.|他在争论中保持中立。
+neutral|The country declared itself neutral.|这个国家宣布中立。
+flexible|My schedule is flexible.|我的时间安排很灵活。
+flexible|The material is soft and flexible.|这种材料柔软有弹性。
+republic|The country became a republic in 1912.|这个国家1912年成为共和国。
+republic|The republic has a new president.|共和国有了新总统。
+draft|He wrote the first draft of the essay.|他写了论文初稿。
+draft|The room is very cold because of the draft.|因为穿堂风房间很冷。
+draught|The draught from the window is strong.|窗户进来的穿堂风很大。
+draught|He caught a cold in the draught.|他在穿堂风里感冒了。
+instinct|Animals act by instinct.|动物凭本能行动。
+instinct|His first instinct was to run.|他的第一本能是逃跑。
+aluminium|The pan is made of aluminium.|这个锅是铝做的。
+aluminium|Aluminium is a light metal.|铝是一种轻金属。
+whoever|Whoever comes first will get the seat.|谁先来谁就有座位。
+whoever|Whoever broke the window must pay.|谁打破窗户谁赔偿。
+ministry|He works in the Ministry of Education.|他在教育部工作。
+ministry|The ministry announced a new policy.|该部宣布了新政策。
+instruct|The teacher instructed us to read aloud.|老师指导我们朗读。
+instruct|He instructed the class in English.|他给这个班教英语。
+ease|He passed the exam with ease.|他轻松通过了考试。
+ease|The medicine brought ease to the pain.|药物缓解了疼痛。
+mathematics|She is good at mathematics.|她数学很好。
+mathematics|Mathematics is my favorite subject.|数学是我最喜欢的科目。
+mechanic|The mechanic fixed my car.|修车工修好了我的车。
+mechanic|He works as a mechanic at the airport.|他在机场当机械师。
+respect|I have great respect for her.|我非常尊敬她。
+respect|We should respect other people's views.|我们应该尊重别人的观点。
+sympathy|She felt sympathy for the poor family.|她同情这个贫困家庭。
+sympathy|He expressed his sympathy to the family.|他向这家人表示慰问。
+bureau|He works at the weather bureau.|他在气象局工作。
+bureau|The bureau is closed on weekends.|该局周末不办公。
+ambition|His ambition is to become a doctor.|他的志向是当医生。
+ambition|She has the ambition to run a company.|她有经营公司的抱负。
+utilize|We should utilize our time well.|我们应该好好利用时间。
+utilize|They utilize solar energy for heating.|他们利用太阳能取暖。
+breeze|A cool breeze came from the sea.|海上吹来凉爽的微风。
+breeze|The breeze moved the curtains.|微风吹动了窗帘。
+costly|The repair was very costly.|修理费用很高。
+costly|It was a costly mistake.|那是个代价高昂的错误。
+ambitious|He is an ambitious young man.|他是个有抱负的年轻人。
+ambitious|The company has an ambitious plan.|公司有个宏大的计划。
+presumably|Presumably, he has already left.|他大概已经走了。
+presumably|The meeting will presumably start at nine.|会议大概九点开始。
+influential|She is an influential writer.|她是位有影响力的作家。
+influential|His advice was very influential.|他的建议影响很大。
+translation|His translation of the poem is good.|他译的这首诗很好。
+translation|The book needs a new translation.|这本书需要新的译本。
+uncertain|The weather is uncertain today.|今天天气不确定。
+uncertain|We are uncertain about the time.|我们对时间不确定。
+dissolve|Salt dissolves in water.|盐溶于水。
+dissolve|The sugar dissolved quickly.|糖很快溶解了。
+statistical|The study used statistical methods.|这项研究用了统计方法。
+statistical|The statistical data is not complete.|统计数据不完整。
+booth|He sold newspapers at a booth.|他在报刊亭卖报。
+booth|We sat in a small booth at the restaurant.|我们坐在餐厅的小卡座里。
+waist|She tied the belt around her waist.|她把腰带系在腰上。
+waist|The water reached his waist.|水没到他的腰。
+royal|The royal family lives in a big palace.|王室住在一座大宫殿里。
+royal|They visited the royal garden.|他们参观了皇家花园。
+cliff|They stood on the cliff and looked down.|他们站在悬崖上往下看。
+cliff|The house is built on a cliff.|房子建在悬崖上。
+cord|He tied the box with a cord.|他用绳子捆好箱子。
+cord|The lamp cord is too short.|台灯的电线太短。
+fortunately|Fortunately, nobody was hurt.|幸好没人受伤。
+fortunately|Fortunately, the rain stopped.|幸好雨停了。
+anonymous|An anonymous letter came yesterday.|昨天来了一封匿名信。
+anonymous|The donor chose to stay anonymous.|捐赠者选择匿名。
+tolerate|I cannot tolerate such rudeness.|我无法容忍这种无礼。
+tolerate|Plants here tolerate heat well.|这里的植物很耐热。
+appreciation|He showed his appreciation with a gift.|他用礼物表示谢意。
+appreciation|Her appreciation of art is deep.|她对艺术的鉴赏很深。
+harm|Too much sugar does harm to you.|吃糖太多对你有害。
+harm|The storm did great harm to the crops.|暴风雨对庄稼造成很大损害。
+flexibility|The job needs flexibility.|这份工作需要灵活性。
+flexibility|The flexibility of the system is good.|系统的灵活性不错。
+tumor|The doctor removed the tumor.|医生切除了肿瘤。
+tumor|The tumor was found early.|肿瘤发现得很早。
+decorate|They decorated the room with flowers.|他们用花装饰房间。
+decorate|She decorated the cake herself.|她自己装饰了蛋糕。
+charge|The hotel charges two hundred a night.|酒店每晚收两百元。
+charge|He was in charge of the project.|他负责这个项目。
+donation|They made a donation to the school.|他们给学校捐了款。
+donation|The donation helped many children.|这笔捐款帮助了许多孩子。
+midst|He was in the midst of the crowd.|他在人群中间。
+midst|In the midst of the storm, the lights went out.|暴风雨中灯灭了。
+persist|She persisted in her efforts.|她坚持努力。
+persist|The rain persisted for three days.|雨持续下了三天。
+consequently|He was ill; consequently, he missed the exam.|他病了，结果错过了考试。
+consequently|The road was closed; consequently, we stayed home.|路封了，所以我们待在家。
+access|You can access the file online.|你可以在线访问文件。
+access|Students have access to the library.|学生可以使用图书馆。
+heal|The wound healed in two weeks.|伤口两周后愈合。
+heal|Time can heal the pain.|时间能治愈痛苦。
+accessible|The museum is accessible to everyone.|博物馆对所有人开放。
+accessible|The book is written in accessible language.|这本书语言通俗易懂。
+organism|A cell is a tiny organism.|细胞是微小的生物体。
+organism|These organisms live in deep water.|这些生物生活在深水里。
+minimum|The minimum age is eighteen.|最低年龄是十八岁。
+minimum|We need a minimum of three people.|我们至少需要三个人。
+conservation|Wildlife conservation is important.|野生动物保护很重要。
+conservation|They work on water conservation.|他们做水资源保护工作。
+stove|She cooked the soup on the stove.|她在炉子上煮汤。
+stove|The stove is very hot.|炉子很烫。
+comprise|The course comprises ten lessons.|这门课包含十节课。
+comprise|The team comprises five members.|团队由五人组成。
+well-known|He is a well-known singer.|他是知名歌手。
+well-known|The place is well-known for its tea.|这个地方以茶闻名。
+surrounding|The surrounding area is very quiet.|周围地区很安静。
+surrounding|They planted trees in the surrounding fields.|他们在周围的田里种了树。
+preliminary|We had a preliminary meeting yesterday.|我们昨天开了预备会。
+preliminary|The results are only preliminary.|结果只是初步的。
+quote|He quoted a line from the poem.|他引用了诗中的一行。
+quote|Can you quote the price for me?|你能给我报个价吗？
+counter|Pay at the counter, please.|请到柜台付款。
+counter|The clerk stood behind the counter.|店员站在柜台后面。
+associate|I associate this song with my childhood.|我把这首歌和童年联系起来。
+associate|He associates with people in the trade.|他和业内人交往。
+frontier|They crossed the frontier at night.|他们夜里越过了边境。
+frontier|Space is the new frontier.|太空是新的前沿。
+bet|I bet he will come late.|我敢打赌他会迟到。
+bet|He lost the bet.|他赌输了。
+disclose|They refused to disclose the name.|他们拒绝透露姓名。
+disclose|He disclosed the secret to no one.|他没向任何人透露秘密。
+beast|The beast ran into the forest.|野兽跑进了森林。
+beast|The lion is a wild beast.|狮子是野兽。
+interfere|Do not interfere with his work.|不要干涉他的工作。
+interfere|His phone interfered with the radio.|他的手机干扰了收音机。
+gaze|She gazed at the stars.|她凝视着星星。
+gaze|He stood and gazed out of the window.|他站着望向窗外。
+attendance|Attendance at the class was high.|课堂出勤率很高。
+attendance|The teacher took attendance every day.|老师每天点名。
+uncover|He uncovered the pot and smelled the soup.|他揭开锅盖闻了闻汤。
+uncover|The police uncovered a crime ring.|警方揭开了一个犯罪团伙。
+innovative|Their products are very innovative.|他们的产品很有创新性。
+innovative|It is an innovative design.|这是一个创新设计。
+reward|He got a reward for his hard work.|他的努力得到了回报。
+reward|They rewarded the boy with a book.|他们用一本书奖励男孩。
+installation|The installation of the machine took a day.|安装机器花了一天。
+installation|They celebrated his installation as chairman.|他们庆祝他就任主席。
+stimulate|Good questions stimulate thinking.|好问题能激发思考。
+stimulate|The policy stimulated the economy.|政策刺激了经济。
+vertical|The wall is not vertical.|这面墙不是垂直的。
+vertical|He drew a vertical line.|他画了一条竖线。
+fleet|The fleet sailed out to sea.|舰队驶向大海。
+fleet|The company has a fleet of trucks.|公司有一批卡车。
+catalog|She looked through the catalog.|她翻看了目录。
+catalog|The store sent me a new catalog.|商店给我寄了新目录。
+sacrifice|They made a sacrifice for the team.|他们为团队做出了牺牲。
+sacrifice|She sacrificed her free time to study.|她牺牲空闲时间学习。
+compel|Illness compelled him to stay home.|疾病迫使他待在家。
+compel|They were compelled to leave.|他们被迫离开。
+confrontation|They avoided a confrontation.|他们避免了对抗。
+confrontation|The confrontation ended in a fight.|对抗以打架告终。
+ideal|This is an ideal place for a picnic.|这是野餐的理想地点。
+ideal|She is an ideal candidate for the job.|她是这份工作的理想人选。
+constitution|The constitution protects our rights.|宪法保护我们的权利。
+constitution|The club changed its constitution.|俱乐部修改了章程。
+cease|The rain ceased at noon.|雨在中午停了。
+cease|They ceased working at five.|他们五点停止工作。
+inherit|He inherited the house from his father.|他从父亲那里继承了房子。
+inherit|She inherited her mother's talent.|她继承了母亲的天赋。
+tray|She carried the tea on a tray.|她用托盘端茶。
+tray|Put the cups back on the tray.|把杯子放回托盘上。
+nasty|The weather has been nasty all week.|这周天气一直很糟。
+nasty|He said something nasty to her.|他对她说了难听的话。
+fierce|The dog is fierce with strangers.|这狗对陌生人很凶。
+fierce|There was fierce competition for the job.|这份工作竞争激烈。
+rational|We need a rational decision.|我们需要理性的决定。
+rational|He is not rational when he is angry.|他生气时不理性。
+kingdom|The kingdom was ruled by a queen.|这个王国由女王统治。
+kingdom|The animal kingdom is huge.|动物界非常庞大。
+weaken|The illness weakened his body.|疾病削弱了他的身体。
+weaken|The dollar weakened against the yuan.|美元对人民币走弱。
+protocol|The two sides signed a protocol.|双方签署了一份议定书。
+protocol|They followed the protocol of the meeting.|他们遵守会议礼仪。
+exclusively|This room is used exclusively for meetings.|这个房间专供会议使用。
+exclusively|The product is sold exclusively online.|这个产品只在网上销售。
+distract|The noise distracted him from study.|噪音让他无法专心学习。
+distract|Do not distract the driver.|不要分散司机注意力。
+depressed|He felt depressed after losing the job.|失业后他很沮丧。
+depressed|The economy was depressed for years.|经济萧条了好几年。

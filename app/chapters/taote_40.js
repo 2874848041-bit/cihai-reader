@@ -1,0 +1,1 @@
+window.__CH&&window.__CH("taote",40,{"t": "第四十章", "paras": ["The movement of the Tao By contraries proceeds; And weakness marks the course Of Tao's mighty deeds. All things under heaven sprang from It as existing (and named); that existence sprang from It as non-existent (and not named)."], "zh": ["反者道之動﹔弱者道之用。天下萬物生于有，有生于無。"]});

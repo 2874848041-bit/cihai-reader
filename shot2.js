@@ -1,0 +1,22 @@
+const { chromium } = require('playwright-core');
+const path = require('path');
+const EXEC = path.join(process.env.HOME,'Library/Caches/ms-playwright/chromium-1148/chrome-mac/Chromium.app/Contents/MacOS/Chromium');
+(async () => {
+  const b = await chromium.launch({ executablePath: EXEC });
+  const c = await b.newContext({ viewport:{width:390,height:844}, deviceScaleFactor:2, isMobile:true, hasTouch:true, locale:'zh-CN' });
+  const p = await c.newPage();
+  const errs=[]; p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+  await p.goto(process.argv[2]); await p.waitForTimeout(600);
+  await p.locator('nav.tabs button[data-v="set"]').click(); await p.waitForTimeout(400);
+  await p.evaluate(()=>window.scrollTo(0,900)); await p.waitForTimeout(300);
+  await p.screenshot({path:'shots/12-set-lower.png'});
+  await p.evaluate(()=>window.scrollTo(0,2000)); await p.waitForTimeout(300);
+  await p.screenshot({path:'shots/13-set-bottom.png'});
+  await p.locator('nav.tabs button[data-v="stat"]').click(); await p.waitForTimeout(400);
+  await p.evaluate(()=>window.scrollTo(0,0)); await p.waitForTimeout(300);
+  await p.screenshot({path:'shots/14-stat.png'});
+  await p.evaluate(()=>window.scrollTo(0,700)); await p.waitForTimeout(300);
+  await p.screenshot({path:'shots/15-stat-lower.png'});
+  console.log('报错数:',errs.length, errs.slice(0,5));
+  await b.close();
+})();

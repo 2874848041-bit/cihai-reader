@@ -1,0 +1,68 @@
+# 莫泊桑短篇标题起止行号（源文件行号，1-based；止行为下一篇标题行）
+3078	THE COLONEL'S IDEAS             	colonels_ideas	   73-  295
+3078	MOTHER SAUVAGE                  	mother_sauvage	  295-  600
+3078	EPIPHANY                        	epiphany	  600- 1040
+3078	THE MUSTACHE                    	mustache	 1040- 1191
+3078	MADAME BAPTISTE                 	madame_baptiste	 1191- 1436
+3078	THE QUESTION OF LATIN           	question_of_latin	 1436- 1892
+3078	A MEETING                       	meeting	 1892- 2250
+3078	THE BLIND MAN                   	blind_man	 2250- 2405
+3078	INDISCRETION                    	indiscretion	 2405- 2637
+3078	A FAMILY AFFAIR                 	family_affair	 2637- 3763
+3078	BESIDE SCHOPENHAUER'S CORPSE    	beside_schopenhauers_corpse	 3763- 3972
+3079	MISS HARRIET                    	miss_harriet	   76-  934
+3079	LITTLE LOUISE ROQUE             	little_louise_roque	  934- 2401
+3079	THE DONKEY                      	donkey	 2401- 2760
+3079	MOIRON                          	moiron	 2760- 3022
+3079	THE DISPENSER OF HOLY WATER     	dispenser_of_holy_water	 3022- 3223
+3079	THE PARRICIDE                   	parricide	 3223- 3478
+3079	BERTHA                          	bertha	 3478- 3843
+3079	THE PATRON                      	patron	 3843- 4090
+3079	THE DOOR                        	door	 4090- 4314
+3079	A SALE                          	sale	 4314- 4590
+3079	THE IMPOLITE SEX                	impolite_sex	 4590- 4800
+3079	A WEDDING GIFT                  	wedding_gift	 4800- 5029
+3079	THE RELIC                       	relic	 5029- 5253
+3081	MONSIEUR PARENT                 	monsieur_parent	   76- 1213
+3081	QUEEN HORTENSE                  	queen_hortense	 1213- 1570
+3081	TIMBUCTOO                       	timbuctoo	 1570- 1878
+3081	TOMBSTONES                      	tombstones	 1878- 2190
+3081	MADEMOISELLE PEARL              	mademoiselle_pearl	 2190- 2824
+3081	THE THIEF                       	thief	 2824- 2995
+3081	CLAIR DE LUNE                   	clair_de_lune	 2995- 3197
+3081	WAITER, A “BOCK”                	waiter_a_bock	 3197- 3506
+3081	AFTER                           	after	 3506- 3747
+3081	FORGIVENESS                     	forgiveness	 3747- 4023
+3081	IN THE SPRING                   	in_the_spring	 4023- 4267
+3081	A QUEER NIGHT IN PARIS          	queer_night_in_paris	 4267- 4762
+3082	THAT COSTLY RIDE                	that_costly_ride	   76-  430
+3082	USELESS BEAUTY                  	useless_beauty	  430- 1160
+3082	THE FATHER                      	father	 1160- 1477
+3082	MY UNCLE SOSTHENES              	my_uncle_sosthenes	 1477- 1768
+3082	THE BARONESS                    	baroness	 1768- 1956
+3082	MOTHER AND SON                  	mother_and_son	 1956- 2203
+3082	THE HAND                        	hand	 2203- 2496
+3082	A TRESS OF HAIR                 	tress_of_hair	 2496- 2773
+3082	ON THE RIVER                    	on_the_river	 2773- 2990
+3082	THE CRIPPLE                     	cripple	 2990- 3191
+3082	A STROLL                        	stroll	 3191- 3412
+3082	ALEXANDRE                       	alexandre	 3412- 3605
+3082	THE LOG                         	log	 3605- 3822
+3082	JULIE ROMAINE                   	julie_romaine	 3822- 4165
+3082	THE RONDOLI SISTERS             	rondoli_sisters	 4165- 5263
+3083	THE FALSE GEMS                  	false_gems	   77-  375
+3083	FASCINATION                     	fascination	  375-  648
+3083	YVETTE SAMORIS                  	yvette_samoris	  648-  840
+3083	A VENDETTA                      	vendetta	  840- 1033
+3083	MY TWENTY-FIVE DAYS             	my_twenty_five_days	 1033- 1361
+3083	“THE TERROR”                    	terror	 1361- 1641
+3083	LEGEND OF MONT ST. MICHEL       	legend_of_mont_st_michel	 1641- 1825
+3083	A NEW YEAR'S GIFT               	new_years_gift	 1825- 2132
+3083	FRIEND PATIENCE                 	friend_patience	 2132- 2414
+3083	ABANDONED                       	abandoned	 2414- 2804
+3083	THE MAISON TELLIER              	maison_tellier	 2804- 3786
+3083	DENIS                           	denis	 3786- 4097
+3083	MY WIFE                         	my_wife	 4097- 4361
+3083	THE UNKNOWN                     	unknown	 4361- 4562
+3083	THE APPARITION                  	apparition	 4562- 4841
+# 跳过：
